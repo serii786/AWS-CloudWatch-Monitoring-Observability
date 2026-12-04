@@ -1,0 +1,13 @@
+{
+  "DashboardName": "EC2-Lambda-Monitoring",
+  "Widgets": [
+    {
+      "Type": "metric",
+      "Title": "EC2 CPU Utilization"
+    },
+    {
+      "Type": "metric",
+      "Title": "Lambda Invocations & Errors"
+    }
+  ]
+}
