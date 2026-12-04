@@ -1,0 +1,8 @@
+{
+  "AlarmName": "High-CPU-Alarm",
+  "MetricName": "CPUUtilization",
+  "Threshold": 80,
+  "ComparisonOperator": "GreaterThanThreshold",
+  "EvaluationPeriods": 1,
+  "Action": "SNS Email Alert"
+}
